@@ -25,7 +25,7 @@ class cordic_scoreboard_2 extends uvm_scoreboard;
     virtual function void write_in(cordic_seq_item tx);
         cordic_seq_item exp_tx;
         
-        if (tx.is_reset_flush) begin
+        if (tx.is_reset) begin
             eq.delete();
             byte_count = 0; // Ensure input state machine resets too
             `uvm_info("SCB_IN", "TLM Reset Packet Received. Expected queue flushed.", UVM_MEDIUM)
