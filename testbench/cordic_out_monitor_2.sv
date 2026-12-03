@@ -20,7 +20,6 @@ class cordic_out_monitor_2 extends uvm_monitor;
 
   virtual task run_phase(uvm_phase phase);
     cordic_seq_item cseq;
-    int byte_cnt;
     
     if (vif.RSTn !== 1'b0) begin
       @(negedge vif.RSTn);
