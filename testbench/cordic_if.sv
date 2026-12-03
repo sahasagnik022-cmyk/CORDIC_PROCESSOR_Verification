@@ -24,8 +24,4 @@ interface cordic_if(input bit CLK,input bit RSTn);
     input DATA_OUT,ERROR,BUSY,DONE;
   endclocking
   
-  modport drv_in(clocking drv_cb,input CLK,RSTn);
-  modport in_mon(clocking in_mon_cb,input CLK,RSTn);
-  modport out_mon(clocking out_mon_cb,input CLK,RSTn);
-  
 endinterface
